@@ -3,13 +3,13 @@
   <channel>
     <title>Claude Switcher</title>
     <item>
-      <title>1.4.3</title>
-      <pubDate>Sun, 08 Nov 2026 16:47:21 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <title>1.5.0</title>
+      <pubDate>Wed, 18 Nov 2026 10:32:44 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Chế độ sáng dễ nhìn hơn: nền menu sáng đặc thay vì xám đục, menu không còn lọt giữa tấm kính cao hơn nó, ẩn thanh cuộn đen (còn acc bên dưới thì mép dưới mờ dần), hiện đủ 100%.]]></description>
-      <enclosure url="https://github.com/ngocnhat2k1/claude-acc-releases/releases/download/mac-v1.4.3/ClaudeAcc-1.4.3.zip" type="application/octet-stream" sparkle:edSignature="Q+oIy6W3B3K7bF/BqwleW+X+ZSsFwVLd6Jw6Hsj84J9sYvWwTpO8enhKT1VkyQvYGDoKUI7QFFWhZNujjJjVCw==" length="2990022"/>
+      <description sparkle:format="plain-text"><![CDATA[Một tài khoản có nhiều workspace: mỗi workspace lưu thành một acc riêng, đổi qua lại không mất workspace kia. Acc đã lưu tự chuyển sang cách lưu mới khi mở app.]]></description>
+      <enclosure url="https://github.com/ngocnhat2k1/claude-acc-releases/releases/download/mac-v1.5.0/ClaudeAcc-1.5.0.zip" type="application/octet-stream" sparkle:edSignature="HLoWIBgDr51A+JAgBAeY8pFzV+dcPPf2lf9ByH5FuEuTpN8jPLaYSbSL6GYveETLorNVx+iJ+pn0f2BNKcHNAg==" length="3000708"/>
     </item>
   </channel>
 </rss>
