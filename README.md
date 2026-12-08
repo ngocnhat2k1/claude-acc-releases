@@ -28,7 +28,7 @@ App làm được:
 - **Xem hạn mức** 5 giờ, tuần và Fable của từng acc, kèm giờ reset.
 - **Tự đổi acc** khi acc đang dùng chạm 95%, theo thứ tự ưu tiên bạn tự xếp: số nhỏ ở góc thẻ acc, chuột phải vào thẻ rồi chọn **Ưu tiên** để đổi. Tắt được bằng công tắc "Tự đổi".
 - **Chọn Model và Effort** mặc định cho Claude Code.
-- **API key dự phòng:** dùng khi mọi acc đều hết hạn mức, có ước tính chi phí.
+- **API key dự phòng:** dùng khi mọi acc đều hết hạn mức. Key Anthropic có ước tính chi phí. Từ 0.5.0 thêm được key DeepSeek, Kimi, GLM hay bên khác có cổng chuẩn Anthropic (chọn nhà cung cấp khi thêm key); lúc chạy key bên khác, app báo rõ đó không phải Claude.
 - **Đổi luôn cả WSL:** bản WSL nào bật "Dùng chung đăng nhập với Windows" trong phần cài đặt thì đổi theo Windows.
 
 ### Cài
